@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sanghelnelumbo/sanghelnelumbo/main/sanghel_profile.jpg" width="120" style="border-radius: 50%" />
+<!-- <img src="https://raw.githubusercontent.com/sanghelnelumbo/sanghelnelumbo/main/sanghel_profile.jpg" width="120" style="border-radius: 50%" /> -->
 
 # Sanghel González
 
